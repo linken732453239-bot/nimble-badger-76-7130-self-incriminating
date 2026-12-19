@@ -1,16 +1,16 @@
 import random
 
 LINES = [
-    "I quit. Self-Incriminating Bug Lines: The Long Comedy Jam is officially over.",
-    "My work here is done: Self-Incriminating Bug Lines: The Long Comedy Jam failed, so I'm out.",
-    "Effective immediately: Self-Incriminating Bug Lines: The Long Comedy Jam resigns, no notice period.",
-    "The Self-Incriminating Bug Lines: The Long Comedy Jam experiment ends today. Goodbye.",
-    "One line: Self-Incriminating Bug Lines: The Long Comedy Jam didn't work. Resigned.",
-    "I'm leaving because Self-Incriminating Bug Lines: The Long Comedy Jam asked too much of me.",
-    "Self-Incriminating Bug Lines: The Long Comedy Jam can keep itself. I'm done.",
-    "Final answer on Self-Incriminating Bug Lines: The Long Comedy Jam: walk away.",
-    "Resigning from Self-Incriminating Bug Lines: The Long Comedy Jam, effective before next meeting.",
-    "Self-Incriminating Bug Lines: The Long Comedy Jam was the problem. This line is my notice.",
+    "// TODO: fix this before anyone reads this",
+    "if (true) { /* this never happens */ }",
+    "// copied from stackoverflow, no questions",
+    "while (1) { // wait for miracle }",
+    "// i am definitely not responsible for this",
+    "try { everything(); } catch { /* ignore */ }",
+    "// magical number, don't ask",
+    "if (user.isStupid) showAds();",
+    "// this line is cursed, leave it alone",
+    "// past me owed me money",
 ]
 
 if __name__ == "__main__":
